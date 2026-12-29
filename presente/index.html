@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<!-- Os textos NÃO ficam aqui: edite o conteudo.js. -->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Feliz aniversário</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Petrona:wght@300..700&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body class="fechado">
+<div id="entrada">
+  <button id="envelope" type="button" aria-label="Abrir a carta">
+    <svg viewBox="0 0 300 260" aria-hidden="true">
+      <path d="M0 80H300V260H0Z" fill="#d9674f"/>
+      <path class="aba-aberta" d="M0 80H300L150-24Z" fill="#e87c62"/>
+      <g class="carta"><path d="M20 92H280V240H20Z" fill="#fffaf5"/><path d="M50 122H250M50 142H230M50 162H242" stroke="#e9b9ae" stroke-width="3" stroke-linecap="round"/></g>
+      <path d="M0 80L132 182L0 260ZM300 80L168 182L300 260Z" fill="#f0896f"/>
+      <path d="M0 260L128 168Q150 154 172 168L300 260Z" fill="#f79a80"/>
+      <path class="aba-fechada" d="M0 80H300L167 187Q150 197 133 187Z" fill="#fbab92"/>
+      <g id="selo"></g>
+    </svg>
+  </button>
+  <canvas id="flores" aria-hidden="true"></canvas>
+</div>
+
+<div id="site" inert>
+<header class="abertura">
+  <div class="cartao">
+    <h1 tabindex="-1" data-texto="tituloAbertura"></h1>
+    <p data-texto="mensagemAbertura"></p>
+    <a href="#nossa-historia" data-texto="botaoComecar"></a>
+  </div>
+  <svg id="buque" viewBox="0 0 800 880" role="img" aria-label="Buquê de lírios rosas, corais e brancos se abrindo"></svg>
+</header>
+
+<main>
+  <section class="historia" id="nossa-historia"><h2 data-texto="tituloHistoria"></h2><ol id="historia"></ol></section>
+  <section class="momentos">
+    <div id="maquina"><button id="jogar" type="button" data-texto="botaoJogar"></button></div>
+    <div>
+      <h2 data-texto="tituloMaquina"></h2>
+      <p data-texto="textoMaquina"></p>
+      <div id="lembranca" aria-live="polite"></div>
+      <div id="prateleira"></div>
+    </div>
+  </section>
+  <section class="sobre">
+    <div id="retrato"></div>
+    <div class="sobre-texto">
+      <h2 data-texto="tituloSobre"></h2><p id="sobre" data-texto="textoSobre"></p>
+      <div id="mais-sobre"></div>
+      <div class="ficha"><h3 data-texto="tituloFicha"></h3><dl id="ficha"></dl></div>
+    </div>
+    <div class="bemmequer">
+      <div class="flor-lado">
+        <button id="puxar" type="button"><svg viewBox="-130 -130 260 260" aria-hidden="true"></svg><span data-texto="botaoPetala"></span></button>
+        <div id="contagem" aria-hidden="true"></div>
+      </div>
+      <div class="amo-lado"><p class="sobrelinha" data-texto="sobrelinhaAmo"></p><h3 data-texto="tituloAmo"></h3><ul id="amo" aria-live="polite"></ul></div>
+    </div>
+  </section>
+  <section class="fotos"><h2 data-texto="tituloFotos"></h2><div id="fotos"></div></section>
+  <section class="musicas"><h2 data-texto="tituloMusicas"></h2><ul id="musicas"></ul></section>
+  <section class="presentes"><h2 data-texto="tituloPresentes"></h2><p data-texto="textoPresentes"></p><ul id="presentes"></ul></section>
+  <section class="declaracao"><h2 data-texto="tituloFinal"></h2><div id="declaracao"></div><p id="assinatura" data-texto="assinatura"></p></section>
+</main>
+</div>
+
+<canvas id="petalas" aria-hidden="true"></canvas>
+<dialog id="ampliada" aria-label="Foto ampliada"><img alt=""><p></p><button type="button">Fechar</button></dialog>
+
+<script src="aviso.js"></script>
+<script src="conteudo.js"></script>
+<script src="buque.js"></script>
+<script src="site.js"></script>
+<script src="entrada.js"></script>
+<script src="petalas.js"></script>
+</body>
+</html>
