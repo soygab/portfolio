@@ -97,7 +97,7 @@ const CONTEUDO = {
     `A criança perturbada e implicante que tem dentro de você.`,
     `O bochechão. Independente se você não gosta.`,
     `Sua forma de lidar com crianças (exceto quando é criança chata).`,
-    `O tanto que você se dedica com oque almeja.`,
+    `O tanto que você se dedica ao que almeja.`,
     `O carinho. Ninguém desconfia com essa cara.`,
     `A encrenqueira que vira neném quando está comigo.`,
   ],
@@ -168,7 +168,7 @@ const CONTEUDO = {
   // ============================================================
   tituloFinal: `Agora falando sério`,
   declaracao: `Por mais que tenha sido algo bobo e simples o que eu fiz aqui,
-  tentei de coração demonstrar oque sinto e vejo em você.
+  tentei de coração demonstrar o que sinto e vejo em você.
   
   Admito que não seja muito fácil lidar comigo, porém saiba que eu te amo muito senhora Isabelly.
   
